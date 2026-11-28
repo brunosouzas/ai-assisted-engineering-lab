@@ -41,5 +41,5 @@ GitHub default branch inspected on 2026-10-06: `main`. Release bases are defined
 Before planning, reviewing or changing this project, read [the applicable project rules](rules/README.md).
 
 - Article repository: this repository was made for a published article and keeps what the article published (its code, OpenSpec content and structure). A change here changes the article, so every merge is Bruno's (level 2), also under a delegation.
-- Board area: `mulesoft` (Azure Boards, project `brunosouzas`).
+- Tracker: Linear brunosouzas, team SW, label `mulesoft`.
 - OpenSpec: `openspec/` is scaffolded as published; it holds no change yet.
