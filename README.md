@@ -4,6 +4,10 @@ A reusable, synthetic Mule 4 application for reproducible AI-assisted engineerin
 
 The initial synthetic customer lookup fixture was adapted from an earlier private lab by the same author. Its MIT licence is retained. No customer, company or production data is included.
 
+## Documentation
+
+- [Architecture](docs/architecture.md): context, the flows of both exercises, module map and CI.
+
 ## Customer lookup exercise
 
 `GET /api/customer-lookup/customers/{customerId}` returns a synthetic customer for `CUST-001`. Invalid, unknown and inactive customers are business errors (`400`). A missing API endpoint returns `404`; unsupported methods, representations and media types use `405`, `406` and `415`; the controlled `CUST-500` system failure returns a sanitised `500`. Error bodies follow the shared `{ "error": { "code": number, "reason": string, "message": string } }` contract. Correlation IDs are carried in the `x-correlation-id` response header.
