@@ -31,6 +31,7 @@ These are source declarations, not evidence of installed runtimes. Maven propert
 Top-level source/documentation directories: `docs`, `src`.
 
 - [README.md](README.md).
+- [docs/architecture.md](docs/architecture.md): keep it in step with a change of flows, structure or CI.
 - [mule-artifact.json](mule-artifact.json).
 - [pom.xml](pom.xml).
 
